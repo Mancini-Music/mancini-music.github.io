@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://formspree.io; base-uri 'none'; form-action https://formspree.io; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; base-uri 'none'; form-action https://formspree.io; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mancini Music Studio | Voice &amp; Piano Lessons in Wadsworth, OH</title>
 <meta name="description" content="Private classical voice and piano lessons in Wadsworth, Ohio with Carol Ann Mancini. 35+ years of teaching experience, college audition prep, and organist/soloist services for weddings and liturgies.">
@@ -29,7 +29,9 @@
 <meta name="geo.placename" content="Wadsworth, Ohio">
 <meta name="theme-color" content="#3b1d3a">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%235a1f3a' stroke='%23d4a843' stroke-width='3'/%3E%3Cg fill='%23e9c46a'%3E%3Cpath d='M25 19 47 14v6l-22 5z'/%3E%3Crect x='25' y='21' width='3.2' height='23'/%3E%3Crect x='43.8' y='16' width='3.2' height='23'/%3E%3Cellipse cx='21.5' cy='44' rx='6.5' ry='4.8' transform='rotate(-20 21.5 44)'/%3E%3Cellipse cx='40.3' cy='39' rx='6.5' ry='4.8' transform='rotate(-20 40.3 39)'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="preload" as="image" href="images/hero-organ-1000.webp" type="image/webp" media="(max-width: 760px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/hero-organ.webp" type="image/webp" media="(min-width: 761px)" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=22">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -155,19 +157,9 @@
 }
 </script>
 </head>
-<!-- HOLIDAY THEME: remove class="holiday-theme" below (in January) to return to the regular year-round design and announcement. -->
+<!-- HOLIDAY THEME: remove class="holiday-theme" below (in January) to return to the regular year-round design. The Christmas card in Lessons & Services is the only seasonal promo and disappears with it. -->
 <body class="holiday-theme">
 <a class="skip" href="#main">Skip to main content</a>
-
-<div class="announce" id="announce" role="region" aria-label="Studio announcement">
-  <div class="wrap announce-inner">
-    <p class="season-only"><span class="announce-star" aria-hidden="true">✦</span> Holiday Gift Certificates Available for Piano &amp; Voice Lessons <span class="announce-dot" aria-hidden="true">·</span> Now booking Christmas Eve &amp; Advent liturgy services.</p>
-    <p class="season-off">Now enrolling Winter &amp; Spring piano and voice students in Wadsworth <span class="announce-dot" aria-hidden="true">·</span> Holiday lesson gift certificates available.</p>
-    <button class="announce-close" type="button" aria-label="Dismiss announcement">
-      <svg aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 14 14"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    </button>
-  </div>
-</div>
 
 <header>
   <div class="wrap nav">
@@ -188,11 +180,10 @@
 <main id="main">
   <section class="hero" id="home" aria-labelledby="hero-title">
     <div class="wrap">
-      <p class="season-badge season-only"><span aria-hidden="true">✦</span> Celebrating the Christmas Season <span class="badge-dot" aria-hidden="true">·</span> Winter Enrollment Now Open <span aria-hidden="true">✦</span></p>
-      <p class="eyebrow">Carol Ann Mancini · Mancini Music Studio · Wadsworth, Ohio</p>
+      <p class="eyebrow"><span class="nowrap">Piano &amp; Voice Lessons</span> · <span class="nowrap">Wadsworth, Ohio</span></p>
       <h1 id="hero-title">Mancini Music</h1>
-      <p class="lead">Voice and piano teacher, organist, and choir director, sharing classical and sacred music for six decades.</p>
-      <a class="btn btn-gold" href="#contact">Book a lesson</a>
+      <p class="lead">Carol Ann Mancini is a voice and piano teacher, organist, and choir director, sharing classical and sacred music for six decades.</p>
+      <a class="btn btn-gold" href="#contact">Text or call to book</a>
       <a class="btn btn-line" href="#services">Lessons &amp; services</a>
     </div>
   </section>
@@ -255,18 +246,18 @@
       </div>
 
       <div class="holiday-callout season-only" role="region" aria-labelledby="holiday-callout-title">
-        <p class="hc-eyebrow"><span aria-hidden="true">✦</span> This Christmas Season <span aria-hidden="true">✦</span></p>
+        <p class="hc-eyebrow"><span aria-hidden="true">✦</span> This Christmas Season · Winter Enrollment Now Open <span aria-hidden="true">✦</span></p>
         <h3 class="sr-only" id="holiday-callout-title">Christmas season at the studio</h3>
         <div class="hc-grid">
           <article class="hc-item">
             <h4>Holiday Lesson Gift Certificates</h4>
             <p>Give the gift of music. A 4-week starter pack of private piano or voice lessons in Wadsworth makes a thoughtful present from parents and grandparents.</p>
-            <a class="btn btn-gold" href="sms:+17748041274">Text about a gift certificate</a>
+            <a class="btn btn-gold" href="sms:+17748041274">Text Carol about gift certificates</a>
           </article>
           <article class="hc-item">
             <h4>Christmas &amp; Advent Sacred Music</h4>
             <p>Carol is available as organist and soprano soloist for parish liturgies and holiday services, including Advent and Christmas Eve. Dates fill quickly, so please inquire early.</p>
-            <a class="btn btn-line" href="#contact">Inquire about dates</a>
+            <a class="btn btn-line" href="sms:+17748041274">Text Carol about dates</a>
           </article>
         </div>
       </div>
@@ -388,22 +379,23 @@
         <p>Interested in voice or piano lessons, audition preparation, or music for a wedding or funeral? Carol would love to hear from you.</p>
 
         <div class="methods">
-          <div class="method method-text">
-            <p class="method-label">Text <span class="pill">Preferred for quick questions</span></p>
-            <a class="method-number" href="sms:+17748041274">
+          <!-- Each whole card is one link, so it is easy to tap on a phone -->
+          <a class="method method-text" href="sms:+17748041274" aria-label="Text Carol at (774) 804-1274" aria-describedby="note-text">
+            <span class="method-label">Text <span class="pill">Preferred for quick questions</span></span>
+            <span class="method-number">
               <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
-              (774) 804-1274<span class="sr-only"> (send a text message)</span>
-            </a>
-            <p class="method-note">Text anytime for lesson availability, rates, or wedding/funeral inquiries (text-only line).</p>
-          </div>
-          <div class="method">
-            <p class="method-label">Call (landline)</p>
-            <a class="method-number" href="tel:+13305901161">
+              (774) 804-1274
+            </span>
+            <span class="method-note" id="note-text">Text anytime for lesson availability, rates, or wedding/funeral inquiries (text-only line).</span>
+          </a>
+          <a class="method" href="tel:+13305901161" aria-label="Call Carol at (330) 590-1161 (landline)" aria-describedby="note-call">
+            <span class="method-label">Call (landline)</span>
+            <span class="method-number">
               <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-              (330) 590-1161<span class="sr-only"> (call)</span>
-            </a>
-            <p class="method-note">For those who prefer a traditional phone call.</p>
-          </div>
+              (330) 590-1161
+            </span>
+            <span class="method-note" id="note-call">For those who prefer a traditional phone call.</span>
+          </a>
         </div>
 
         <div class="contact-extra">
@@ -468,6 +460,18 @@
   </div>
 </footer>
 
-<script src="script.js?v=19"></script>
+<!-- Phones only: text and call buttons that stay at the bottom of the screen -->
+<nav class="callbar" aria-label="Contact Carol">
+  <a class="callbar-btn callbar-text" href="sms:+17748041274">
+    <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+    Text Carol
+  </a>
+  <a class="callbar-btn" href="tel:+13305901161">
+    <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    Call
+  </a>
+</nav>
+
+<script src="script.js?v=20"></script>
 </body>
 </html>

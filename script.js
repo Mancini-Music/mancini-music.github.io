@@ -40,28 +40,6 @@ if (toggle && menu) {
   });
 }
 
-// Dismissible announcement bar (remembered per visitor; change the key for a new announcement)
-const announce = document.getElementById('announce');
-// The holiday banner and the regular banner are remembered separately.
-const ANNOUNCE_KEY = document.body.classList.contains('holiday-theme')
-  ? 'mm-announce-holiday-2026'
-  : 'mm-announce-winter-spring-2027';
-if (announce) {
-  let dismissed = false;
-  try { dismissed = localStorage.getItem(ANNOUNCE_KEY) === '1'; } catch (err) { /* storage unavailable */ }
-  if (dismissed) announce.hidden = true;
-
-  const close = announce.querySelector('.announce-close');
-  if (close) {
-    close.addEventListener('click', () => {
-      announce.hidden = true;
-      try { localStorage.setItem(ANNOUNCE_KEY, '1'); } catch (err) { /* storage unavailable */ }
-      const skip = document.querySelector('.skip');
-      if (skip) skip.focus();
-    });
-  }
-}
-
 // Inquiry form (Formspree). Replace YOUR_FORM_ID in index.html with the real form ID to turn it on.
 const form = document.getElementById('inquiry-form');
 const formStatus = document.getElementById('form-status');
