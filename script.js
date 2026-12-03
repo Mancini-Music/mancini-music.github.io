@@ -40,6 +40,26 @@ if (toggle && menu) {
   });
 }
 
+// Experience: on phones, show the most recent entries with a button for the full history.
+// Without this script everything simply stays visible. On desktop the full list always shows (see styles.css).
+const expList = document.getElementById('experience-list');
+const expMore = document.querySelector('.btn-more');
+if (expList && expMore) {
+  const setExpanded = (open) => {
+    expList.classList.toggle('is-collapsed', !open);
+    expMore.setAttribute('aria-expanded', String(open));
+    expMore.textContent = open ? 'Show less' : 'Show full history';
+  };
+  setExpanded(false);
+  expMore.hidden = false;
+  expMore.addEventListener('click', () => {
+    const open = expMore.getAttribute('aria-expanded') !== 'true';
+    setExpanded(open);
+    // After collapsing, keep the button on screen so the visitor doesn't lose their place
+    if (!open) expMore.scrollIntoView({ block: 'center' });
+  });
+}
+
 // Inquiry form (Formspree). Replace YOUR_FORM_ID in index.html with the real form ID to turn it on.
 const form = document.getElementById('inquiry-form');
 const formStatus = document.getElementById('form-status');
