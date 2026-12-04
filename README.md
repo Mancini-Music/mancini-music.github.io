@@ -2,7 +2,7 @@
 
 Website for Carol Ann Mancini, voice and piano teacher, organist, and choir director in Wadsworth, Ohio.
 
-Live site: https://mancini-music.github.io/
+Live site: https://mancinimusicstudio.com/
 
 Static site (HTML, CSS, and JavaScript; no build step):
 - `index.html`: content (Home, About, Lessons & Services, Experience, Contact)
