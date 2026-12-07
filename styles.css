@@ -55,7 +55,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.94);backdro
 }
 .hero{background:linear-gradient(160deg,rgba(43,18,42,.93) 0%,rgba(90,45,87,.82) 100%),var(--hero-photo) center 35%/cover no-repeat,var(--plum);color:#fff;padding:110px 0 100px;position:relative;overflow:hidden}
 .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:var(--fs-sm);color:var(--gold-soft);margin:0 0 14px}
-.hero h1{font-family:var(--serif);font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;margin:0 0 20px}
+.hero h1{font-family:var(--serif);font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;margin:0 0 20px;text-wrap:balance}
 .hero p.lead{font-size:var(--fs-md);max-width:620px;text-wrap:pretty;color:#eadfe9;margin:0 0 32px}
 .btn{display:inline-block;padding:13px 28px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer}
 .btn-gold{background:var(--gold);color:#1f1405}
