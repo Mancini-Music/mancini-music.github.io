@@ -1,3 +1,10 @@
+/* Headings font: Playfair Display, self-hosted (SIL Open Font License, see fonts/OFL.txt).
+   One variable file covers weights 400–700; the italic is a second file. Latin characters only. */
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400 700;font-display:swap;
+  src:url("fonts/playfair-display-latin.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 700;font-display:swap;
+  src:url("fonts/playfair-display-italic-latin.woff2") format("woff2")}
+
 :root{
   --bg:#fbf7f1; --surface:#ffffff; --ink:#1f1a17; --muted:#5e544d;
   --plum:#3b1d3a; --plum-2:#5a2d57; --gold:#b9852a; --gold-text:#8a6214; --gold-soft:#f0dcb2; --line:#e6ddd1;
@@ -119,7 +126,20 @@ h2{font-family:var(--serif);font-size:clamp(var(--fs-xl),4vw,var(--fs-2xl));colo
 .highlights{margin:0;padding-left:20px}
 .highlights li{margin-bottom:12px;color:var(--muted)}
 .highlights strong{color:var(--ink)}
-.when{color:var(--plum-2);font-size:var(--fs-sm);font-weight:600;white-space:nowrap}
+/* Dates stay quiet: the action color is kept for ways to contact Carol */
+.when{color:var(--muted);font-size:var(--fs-sm);font-weight:600;white-space:nowrap}
+
+/* "See Carol's full experience": a native <details>, so it works without JavaScript */
+.exp-more{margin-top:4px}
+.exp-more > summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;color:var(--plum);font-weight:600;cursor:pointer;list-style:none}
+.exp-more > summary::-webkit-details-marker{display:none}
+.exp-more > summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.exp-more[open] > summary::after{transform:translateY(2px) rotate(225deg)}
+@media(prefers-reduced-motion:reduce){.exp-more > summary::after{transition:none}}
+.exp-more > summary:hover{background:var(--gold-soft)}
+.exp-more[open] > summary{margin-bottom:28px}
+.timeline-start{padding-bottom:4px}
+.timeline-start li:last-child{padding-bottom:8px}
 
 /* Contact */
 .contact{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:start}
@@ -275,7 +295,6 @@ body:not(.holiday-theme) .season-only{display:none!important}
 .holiday-theme .stats{border-bottom-color:#e6d7b5}
 .holiday-theme .icon{background:#f1e5c9;color:var(--evergreen)}
 .holiday-theme .timeline{border-left-color:#e3d1a6}
-.holiday-theme .when{color:var(--cranberry)}
 .holiday-theme .pill{background:#f1e5c9;color:var(--evergreen)}
 .holiday-theme .photo-grid figcaption{background:linear-gradient(transparent,rgba(17,37,30,.86))}
 
@@ -341,10 +360,38 @@ body:not(.holiday-theme) .season-only{display:none!important}
   .about .plaque-est{margin-top:8px}
 }
 
-/* Experience on phones: recent entries first, with a button for the full history (script.js) */
-.btn-more{display:none}
-@media(max-width:760px){
-  .exp-grid.is-collapsed .exp-extra{display:none}
-  .btn-more{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;color:var(--plum);font:inherit;font-weight:600;cursor:pointer}
-  .btn-more:hover{background:var(--gold-soft)}
-}
+/* =====================================================================
+   CONTACT: a full-width dark band, like the hero (plum, or evergreen in
+   the holiday theme). Text colors are the hero's, all above 4.5:1.
+   Text card = the action color (gold, or cranberry at Christmas);
+   Call card = outlined, like the hero's second button.
+   ===================================================================== */
+#contact{background:linear-gradient(160deg,rgba(43,18,42,.35),transparent 60%),var(--plum);color:#eadfe9}
+#contact h2,.holiday-theme #contact h2{color:#fff}
+#contact .label{color:var(--gold-soft)}
+#contact .note{color:#eadfe9}
+#contact :focus-visible{outline-color:var(--gold-soft)}
+/* Text card: filled with the action color */
+#contact .method-text{background:var(--gold);border:2px solid var(--gold);color:#1f1405;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+#contact .method-text .method-label,#contact .method-text .method-number,
+#contact .method-text .method-number svg,#contact .method-text .method-note{color:#1f1405}
+#contact .method-text:hover{background:#cf9a3a;border-color:#cf9a3a}
+/* Call card: outlined on the dark band */
+#contact .method:not(.method-text){background:rgba(255,255,255,.06);border:1.5px solid var(--gold-soft);color:#fff}
+#contact .method:not(.method-text) .method-label,#contact .method:not(.method-text) .method-number svg{color:var(--gold-soft)}
+#contact .method:not(.method-text) .method-number{color:#fff}
+#contact .method:not(.method-text) .method-note{color:#eadfe9}
+#contact .method:not(.method-text):hover{background:rgba(255,255,255,.12);box-shadow:none}
+#contact .fb{color:#fff;border-color:var(--gold-soft)}
+#contact .fb:hover{background:rgba(255,255,255,.12)}
+/* The footer is the same dark color: a thin line keeps the two apart */
+footer{border-top:1px solid rgba(255,255,255,.12)}
+
+.holiday-theme #contact{background:radial-gradient(ellipse 60% 80% at 85% 0%,rgba(232,190,110,.14),transparent 70%),var(--evergreen);color:#efe7d6}
+.holiday-theme #contact .note,.holiday-theme #contact .method:not(.method-text) .method-note{color:#efe7d6}
+.holiday-theme #contact .method-text{background:var(--cranberry);border-color:var(--antique-gold);color:#fff}
+.holiday-theme #contact .method-text .method-label,.holiday-theme #contact .method-text .method-number,
+.holiday-theme #contact .method-text .method-number svg,.holiday-theme #contact .method-text .method-note{color:#fff}
+.holiday-theme #contact .method-text:hover{background:var(--cranberry-2);border-color:var(--antique-gold)}
+.holiday-theme #contact .method:not(.method-text){border-color:rgba(197,160,89,.8)}
+.holiday-theme #contact .fb{border-color:rgba(197,160,89,.8)}

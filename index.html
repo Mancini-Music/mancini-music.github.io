@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; base-uri 'none'; form-action https://formspree.io; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; base-uri 'none'; form-action https://formspree.io; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mancini Music Studio | Voice &amp; Piano Lessons in Wadsworth, OH</title>
 <meta name="description" content="Private classical voice and piano lessons in Wadsworth, Ohio with Carol Ann Mancini. 35+ years of teaching experience, college audition prep, and organist/soloist services for weddings and liturgies.">
@@ -31,7 +31,8 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%235a1f3a' stroke='%23d4a843' stroke-width='3'/%3E%3Cg fill='%23e9c46a'%3E%3Cpath d='M25 19 47 14v6l-22 5z'/%3E%3Crect x='25' y='21' width='3.2' height='23'/%3E%3Crect x='43.8' y='16' width='3.2' height='23'/%3E%3Cellipse cx='21.5' cy='44' rx='6.5' ry='4.8' transform='rotate(-20 21.5 44)'/%3E%3Cellipse cx='40.3' cy='39' rx='6.5' ry='4.8' transform='rotate(-20 40.3 39)'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" as="image" href="images/hero-organ-1000.webp" type="image/webp" media="(max-width: 760px)" fetchpriority="high">
 <link rel="preload" as="image" href="images/hero-organ.webp" type="image/webp" media="(min-width: 761px)" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=23">
+<link rel="preload" as="font" href="fonts/playfair-display-latin.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=24">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -302,16 +303,21 @@
     <div class="wrap">
       <h2 id="experience-title">Experience</h2>
       <p class="sub">A career in teaching, church music, and classical performance.</p>
-      <div class="exp-grid" id="experience-list">
+      <h3 class="col-title">Church Music</h3>
+      <ol class="timeline timeline-start">
+        <li><span class="yr">2025–present</span><strong>St. Andrew the Apostle Parish, Norton, OH</strong>Choir Director and Organist</li>
+        <li><span class="yr">2017–2024</span><strong>Sacred Heart of Jesus Parish, Wadsworth, OH</strong>Teen Choir Director and Organist</li>
+      </ol>
+      <!-- The rest of Carol's history opens with this button (a native <details>, no JavaScript needed) -->
+      <details class="exp-more">
+        <summary>See Carol's full experience</summary>
+      <div class="exp-grid">
         <div>
-          <h3 class="col-title">Church Music</h3>
-          <ol class="timeline">
-            <li><span class="yr">2025–present</span><strong>St. Andrew the Apostle Parish, Norton, OH</strong>Choir Director and Organist</li>
-            <li><span class="yr">2017–2024</span><strong>Sacred Heart of Jesus Parish, Wadsworth, OH</strong>Teen Choir Director and Organist</li>
+          <ol class="timeline" start="3">
             <li><span class="yr">2008–2011</span><strong>American Guild of Organists, Worcester Chapter, Worcester, Massachusetts</strong>Member; substitute organist for area churches, playing for all liturgies</li>
-            <li class="exp-extra"><span class="yr">2007–2011</span><strong>St. Michael's Parish, Mendon, MA</strong>Organist and adult choir director for Sunday liturgies, Confirmation, Christmas Eve, Holy Week, and Easter; organist and soloist for weddings and funerals; Liturgy Committee member</li>
-            <li class="exp-extra"><span class="yr">1989–1993</span><strong>St. Agnes Parish, Orrville, OH</strong>Adult choir director for Sunday liturgies, Christmas, Easter, Confirmation, and RCIA; Liturgy Committee member</li>
-            <li class="exp-extra"><span class="yr">1965–1973</span><strong>Sacred Heart of Jesus Parish, Milford, MA</strong>Organist for Sunday liturgies, Confirmation, First Holy Communion, weddings, and funerals</li>
+            <li><span class="yr">2007–2011</span><strong>St. Michael's Parish, Mendon, MA</strong>Organist and adult choir director for Sunday liturgies, Confirmation, Christmas Eve, Holy Week, and Easter; organist and soloist for weddings and funerals; Liturgy Committee member</li>
+            <li><span class="yr">1989–1993</span><strong>St. Agnes Parish, Orrville, OH</strong>Adult choir director for Sunday liturgies, Christmas, Easter, Confirmation, and RCIA; Liturgy Committee member</li>
+            <li><span class="yr">1965–1973</span><strong>Sacred Heart of Jesus Parish, Milford, MA</strong>Organist for Sunday liturgies, Confirmation, First Holy Communion, weddings, and funerals</li>
           </ol>
         </div>
         <div>
@@ -332,7 +338,7 @@
           </ul>
         </div>
       </div>
-      <button class="btn-more" type="button" aria-expanded="true" aria-controls="experience-list" hidden>Show full history</button>
+      </details>
     </div>
   </section>
 
@@ -473,6 +479,6 @@
   </a>
 </nav>
 
-<script src="script.js?v=21"></script>
+<script src="script.js?v=22"></script>
 </body>
 </html>
