@@ -34,8 +34,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.94);backdro
 .menu{display:flex;gap:6px;list-style:none;margin:0;padding:0}
 .menu a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500}
 .menu a:hover{background:var(--gold-soft)}
-.menu a.cta{background:var(--plum);color:#fff}
-.menu a.cta:hover{background:var(--plum-2)}
+/* Contact button: the action color (gold, like .btn-gold; cranberry in the holiday theme) */
+.menu a.cta{background:var(--gold);color:#1f1405}
+.menu a.cta:hover{background:#cf9a3a}
 .toggle{display:none;min-height:44px;background:none;border:2px solid var(--plum);color:var(--plum);border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}
 @media(max-width:760px){
   .toggle{display:block;margin-left:auto}
@@ -256,7 +257,7 @@ body:not(.holiday-theme) .season-only{display:none!important}
 .holiday-theme header{background:rgba(250,246,238,.94);border-bottom-color:#e2d4b6}
 .holiday-theme .brand span{color:var(--gold-text)}
 .holiday-theme .menu a:hover{background:#f1e7d1}
-.holiday-theme .menu a.cta{background:var(--cranberry)}
+.holiday-theme .menu a.cta{background:var(--cranberry);color:#fff}
 .holiday-theme .menu a.cta:hover{background:var(--cranberry-2)}
 
 /* Headings in evergreen with a short gold line beneath */
@@ -341,9 +342,9 @@ body:not(.holiday-theme) .season-only{display:none!important}
   .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;
     padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,247,241,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
   .callbar-btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:999px;border:2px solid var(--plum);background:var(--surface);color:var(--plum);font-weight:600;text-decoration:none}
-  .callbar-text{background:var(--plum);color:#fff}
+  .callbar-text{background:var(--gold);border-color:var(--gold);color:#1f1405}
   .holiday-theme .callbar{background:rgba(250,246,238,.97)}
-  .holiday-theme .callbar-text{background:var(--cranberry);border-color:var(--cranberry)}
+  .holiday-theme .callbar-text{background:var(--cranberry);border-color:var(--cranberry);color:#fff}
   body{padding-bottom:72px}
 }
 
